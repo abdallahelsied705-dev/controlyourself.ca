@@ -39,7 +39,7 @@ export default async function FrProductDetail({ params }: { params: Promise<{ sl
   const plan = getFrPlan(slug);
   if (!plan) notFound();
 
-  const wa = `https://wa.me/212710141872?text=${encodeURIComponent(`controlyourself.ca - Forfait ${plan.label} IPTV Canada (${plan.priceStr})`)}`;
+  const wa = `https://wa.me/212707711512?text=${encodeURIComponent(`controlyourself.ca - Forfait ${plan.label} IPTV Canada (${plan.priceStr})`)}`;
 
   const schema = {
     "@context": "https://schema.org",

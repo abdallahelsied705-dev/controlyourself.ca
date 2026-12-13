@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Tv, Mail } from "lucide-react";
 
-const WHATSAPP = "https://wa.me/212710141872";
+const WHATSAPP = "https://wa.me/212707711512";
 const EMAIL = "supportteamiptv@gmail.com";
 
 const columns: Record<string, { label: string; href: string }[]> = {
@@ -46,7 +46,7 @@ export default function FrFooter() {
             </p>
             <div className="flex flex-col gap-2">
               <a
-                href="https://wa.me/212710141872?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h"
+                href="https://wa.me/212707711512?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex w-fit rounded-full bg-gradient-to-r from-brand-600 to-brand-500 px-4 py-2 text-xs font-semibold text-white shadow-lg shadow-brand-600/30 transition-transform hover:scale-105"
@@ -59,7 +59,7 @@ export default function FrFooter() {
                 rel="noopener noreferrer"
                 className="text-xs text-zinc-400 transition-colors hover:text-white"
               >
-                WhatsApp : +212 710 141 872
+                WhatsApp : +212 707 711 512
               </a>
               <a
                 href={`mailto:${EMAIL}`}

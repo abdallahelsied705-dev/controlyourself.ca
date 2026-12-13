@@ -112,7 +112,7 @@ export default function FrProduct() {
                   <p className="mt-1 text-xs text-brand-300">{p.perMonth}</p>
                   <p className="mt-3 flex-1 text-sm text-zinc-400">{p.blurb}</p>
                   <a
-                    href={`https://wa.me/212710141872?text=controlyourself.ca%20-%20Forfait%20${p.label.replace(" ", "%20")}`}
+                    href={`https://wa.me/212707711512?text=controlyourself.ca%20-%20Forfait%20${p.label.replace(" ", "%20")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`btn-shine relative mt-6 inline-flex items-center justify-center gap-1.5 overflow-hidden rounded-full px-4 py-2.5 text-sm font-semibold transition-transform hover:scale-[1.03] ${

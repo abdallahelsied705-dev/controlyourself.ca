@@ -1,7 +1,7 @@
 import { ArrowRight, Play, ShieldCheck, Sparkles, Zap, Radio, Tv, Smartphone, MonitorPlay, Scissors } from "lucide-react";
 import CountUp from "../../components/CountUp";
 
-const TRIAL_URL = "https://wa.me/212710141872?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h";
+const TRIAL_URL = "https://wa.me/212707711512?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h";
 
 const stats = [
   { to: 50000, suffix: "+", label: "Chaînes en direct" },

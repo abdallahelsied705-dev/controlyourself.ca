@@ -61,7 +61,7 @@ export default function DmcaPolicy() {
         },
         {
           heading: "Where to Send Notices",
-          body: "Send copyright notices and counter-notices by email to supportteamiptv@gmail.com with the subject line \"DMCA Notice\" or \"DMCA Counter-Notice\". You can also reach our team via WhatsApp at +212 710 141 872.",
+          body: "Send copyright notices and counter-notices by email to supportteamiptv@gmail.com with the subject line \"DMCA Notice\" or \"DMCA Counter-Notice\". You can also reach our team via WhatsApp at +212 707 711 512.",
         },
       ]}
     />

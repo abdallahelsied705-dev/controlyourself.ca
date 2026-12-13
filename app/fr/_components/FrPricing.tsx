@@ -118,7 +118,7 @@ export default function FrPricing() {
         <div className="mb-10 grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-5">
           {plans.map((plan, i) => {
             const price = plan.devicePrices[devices as keyof typeof plan.devicePrices];
-            const href = `https://wa.me/212710141872?text=${encodeURIComponent(`controlyourself.ca - Forfait ${plan.name} / ${devices} ${devices === 1 ? "appareil" : "appareils"} - ${price} $`)}`;
+            const href = `https://wa.me/212707711512?text=${encodeURIComponent(`controlyourself.ca - Forfait ${plan.name} / ${devices} ${devices === 1 ? "appareil" : "appareils"} - ${price} $`)}`;
 
             const body = (
               <div className={`relative flex h-full flex-col rounded-[1.2rem] p-6 ${plan.highlight ? "bg-gradient-to-b from-ink-700 to-ink-900" : ""}`}>

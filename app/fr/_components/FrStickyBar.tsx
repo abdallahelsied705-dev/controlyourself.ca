@@ -34,7 +34,7 @@ export default function FrStickyBar() {
 
         <div className="flex items-center gap-3 flex-shrink-0">
           <a
-            href="https://wa.me/212710141872?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h"
+            href="https://wa.me/212707711512?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h"
             target="_blank"
             rel="noopener noreferrer"
             className="whitespace-nowrap rounded-full bg-gradient-to-r from-brand-600 to-brand-500 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-brand-600/30 transition-transform hover:scale-105"

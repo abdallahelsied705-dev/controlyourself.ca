@@ -48,7 +48,7 @@ const breadcrumbSchema = {
   ],
 };
 
-const TRIAL_LINK = "https://wa.me/212710141872?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial";
+const TRIAL_LINK = "https://wa.me/212707711512?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial";
 
 const planFeatures = [
   "50,000+ Live Channels",
@@ -176,7 +176,7 @@ export default function ProductCatalogPage() {
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {products.map((product) => {
-                const waLink = `https://wa.me/212710141872?text=${encodeURIComponent(product.whatsappMessage)}`;
+                const waLink = `https://wa.me/212707711512?text=${encodeURIComponent(product.whatsappMessage)}`;
                 return (
                   <div
                     key={product.slug}

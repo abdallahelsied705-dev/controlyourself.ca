@@ -27,7 +27,7 @@ export default function WhatsAppButton() {
 
       {/* WhatsApp button */}
       <a
-        href="https://wa.me/212710141872?text=controlyourself.ca%20-%20I%20want%20more%20information"
+        href="https://wa.me/212707711512?text=controlyourself.ca%20-%20I%20want%20more%20information"
         target="_blank"
         rel="noopener noreferrer"
         className="relative w-14 h-14 bg-[#25D366] hover:bg-[#20bd5a] rounded-full flex items-center justify-center shadow-lg shadow-[#25D366]/30 transition-all hover:scale-110"

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { X } from "lucide-react";
 
-const TRIAL_URL = "https://wa.me/212710141872?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h";
+const TRIAL_URL = "https://wa.me/212707711512?text=controlyourself.ca%20-%20Essai%20gratuit%2024%20h";
 
 export default function FrOfferBanner() {
   const [dismissed, setDismissed] = useState(false);

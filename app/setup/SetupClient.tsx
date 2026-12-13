@@ -360,7 +360,7 @@ export default function SetupClient() {
                 <p className="text-zinc-400 text-sm">Our team will set it up for you — free of charge.</p>
               </div>
               <a
-                href="https://wa.me/212710141872?text=Hi%2C%20I%20need%20help%20setting%20up%20my%20IPTV"
+                href="https://wa.me/212707711512?text=Hi%2C%20I%20need%20help%20setting%20up%20my%20IPTV"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-shrink-0 bg-[#0e7a52] hover:bg-[#0b6a47] text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors"

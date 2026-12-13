@@ -85,7 +85,7 @@ export default function FrSetup() {
               <p className="text-sm text-zinc-400">Notre équipe configure tout pour vous — gratuitement.</p>
             </div>
             <a
-              href="https://wa.me/212710141872?text=Bonjour%2C%20j'ai%20besoin%20d'aide%20pour%20installer%20mon%20IPTV"
+              href="https://wa.me/212707711512?text=Bonjour%2C%20j'ai%20besoin%20d'aide%20pour%20installer%20mon%20IPTV"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex flex-shrink-0 items-center gap-2 rounded-full bg-[#0e7a52] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[#25D366]/20 transition-transform hover:scale-105"

@@ -278,7 +278,7 @@ export default async function BlogPostPage({ params }: Props) {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="https://wa.me/212710141872?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial"
+              href="https://wa.me/212707711512?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-brand-500 hover:bg-brand-400 text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors"
@@ -286,7 +286,7 @@ export default async function BlogPostPage({ params }: Props) {
               Start Free Trial
             </a>
             <a
-              href="https://wa.me/212710141872?text=Hi%2C%20I%27d%20like%20more%20information"
+              href="https://wa.me/212707711512?text=Hi%2C%20I%27d%20like%20more%20information"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#0e7a52] hover:bg-[#0b6a47] text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors"

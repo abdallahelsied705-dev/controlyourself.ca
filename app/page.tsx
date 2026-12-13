@@ -57,7 +57,7 @@ const schema = {
         "@type": "ContactPoint",
         contactType: "customer support",
         email: "supportteamiptv@gmail.com",
-        telephone: "+212710141872",
+        telephone: "+212707711512",
         availableLanguage: "English",
         areaServed: "CA",
       },

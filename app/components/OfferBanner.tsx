@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { X } from "lucide-react";
 
-const TRIAL_URL = "https://wa.me/212710141872?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial";
+const TRIAL_URL = "https://wa.me/212707711512?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial";
 
 // Promotional strip above the navbar (home page only). Every claim here must be
 // a standing fact of the offer — no countdowns or invented deadlines.

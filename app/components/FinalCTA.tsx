@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 
-const TRIAL_URL = "https://wa.me/212710141872?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial";
+const TRIAL_URL = "https://wa.me/212707711512?text=controlyourself.ca%20-%20Free%2024-Hour%20Trial";
 
 export default function FinalCTA() {
   return (

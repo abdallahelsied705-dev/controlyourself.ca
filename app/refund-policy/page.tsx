@@ -53,7 +53,7 @@ export default function RefundPolicy() {
         },
         {
           heading: "Contact Us",
-          body: "For refund requests or billing queries, contact our support team at supportteamiptv@gmail.com or via WhatsApp at +212 710 141 872. We aim to respond within 24 hours.",
+          body: "For refund requests or billing queries, contact our support team at supportteamiptv@gmail.com or via WhatsApp at +212 707 711 512. We aim to respond within 24 hours.",
         },
       ]}
     />

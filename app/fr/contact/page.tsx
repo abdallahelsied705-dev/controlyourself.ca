@@ -6,12 +6,12 @@ import FrFooter from "../_components/FrFooter";
 import { SITE_URL } from "../../lib/site";
 
 const BASE = SITE_URL;
-const WA = "https://wa.me/212710141872?text=controlyourself.ca%20-%20J'ai%20une%20question";
+const WA = "https://wa.me/212707711512?text=controlyourself.ca%20-%20J'ai%20une%20question";
 const EMAIL = "supportteamiptv@gmail.com";
 
 const TITLE = "Contact — IPTV Canada (service en français)";
 const DESCRIPTION =
-  "Joignez l'équipe IPTV Canada en français sur WhatsApp (+212 710 141 872) ou par courriel. Essai gratuit, aide à l'installation et dépannage, jour et nuit.";
+  "Joignez l'équipe IPTV Canada en français sur WhatsApp (+212 707 711 512) ou par courriel. Essai gratuit, aide à l'installation et dépannage, jour et nuit.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -75,7 +75,7 @@ export default function FrContact() {
               <p className="mt-4 text-lg font-semibold text-white">WhatsApp</p>
               <p className="mt-1 text-sm text-zinc-400">La façon la plus rapide de nous joindre.</p>
               <p className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-300">
-                +212 710 141 872 <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
+                +212 707 711 512 <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
               </p>
             </a>
 

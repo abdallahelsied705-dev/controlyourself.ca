@@ -126,7 +126,7 @@ export default function Pricing() {
         <div className="mb-10 grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-5">
           {plans.map((plan, i) => {
             const price = plan.devicePrices[devices as keyof typeof plan.devicePrices];
-            const href = `https://wa.me/212710141872?text=${encodeURIComponent(`controlyourself.ca - ${plan.name} / ${devices} ${devices === 1 ? "Device" : "Devices"} - C$${price}`)}`;
+            const href = `https://wa.me/212707711512?text=${encodeURIComponent(`controlyourself.ca - ${plan.name} / ${devices} ${devices === 1 ? "Device" : "Devices"} - C$${price}`)}`;
 
             const body = (
               <div
